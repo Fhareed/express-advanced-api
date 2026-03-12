@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/seatcanvas.tsx","./src/components/selectionsummary.tsx","./src/components/toolbar.tsx","./src/components/ui/liquid-glass-button.tsx","./src/lib/utils.ts","./src/store/useseatstore.ts","./src/utils/a11ymanager.ts","./src/utils/adjacentseats.ts","./vite-env.d.ts"],"version":"5.9.3"}
